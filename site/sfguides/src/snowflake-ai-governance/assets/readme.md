@@ -8,12 +8,12 @@
 
 An **enterprise-grade autonomous governance system** for Snowflake that automatically:
 
-Γ£à Monitors & Optimizes - Real-time performance, cost, and health tracking  
-Γ£à Enforces Security - Access control, PII detection, spillage prevention  
-Γ£à Manages Resources - Auto-scale warehouses, suspend idle, abort runaway queries  
-Γ£à Prevents Breaches - Data spillage detection, user access monitoring  
-Γ£à Cleans Up Users - Auto-remove inactive users (90+ days)  
-Γ£à Alerts & Reports - Slack alerts, daily email reports, approval workflows  
+Γ Monitors & Optimizes - Real-time performance, cost, and health tracking  
+Γ Enforces Security - Access control, PII detection, spillage prevention  
+Γ Manages Resources - Auto-scale warehouses, suspend idle, abort runaway queries  
+Γ Prevents Breaches - Data spillage detection, user access monitoring  
+Γ Cleans Up Users - Auto-remove inactive users (90+ days)  
+Γ Alerts & Reports - Slack alerts, daily email reports, approval workflows  
 
 **Zero manual intervention required!** 
 
